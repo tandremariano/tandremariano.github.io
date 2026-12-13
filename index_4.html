@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>André Mariano Tohio</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="description" content="André Mariano Tohio, juriste du numérique et du sport : conformité, intelligence artificielle, éthique et protection des données personnelles. Bénin · France.">
+<meta property="og:title" content="André Mariano Tohio · Juriste du numérique &amp; du sport">
+<meta property="og:description" content="Conformité · IA · Éthique · Protection des données personnelles. Formations, réalisations et contact.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://tandremariano.github.io/">
+<meta property="og:image" content="https://tandremariano.github.io/apercu.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://tandremariano.github.io/">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+@font-face{font-family:'Poppins';font-style:normal;font-weight:300;font-display:swap;src:url(poppins-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(poppins-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(poppins-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(poppins-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:700;font-display:swap;src:url(poppins-latin-700-normal.woff2) format('woff2')}
+:root{color-scheme:light;--g950:#08170F;--g900:#0B1F18;--g800:#0F2E24;--g700:#134434;--g600:#1A5A44;--jade:#2E8B67;--mint:#A6CDBB;--paper:#F3F6F4;--ink:#0F2E24;--muted:#56665F;--line:#DCE4E0;--ease:cubic-bezier(.2,.7,.1,1)}
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;overflow-x:clip}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 'Poppins',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3{margin:0;font-weight:300;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.4vw,52px)}h2 b{font-weight:700}
+h3{font-size:19px;font-weight:600;line-height:1.3}
+p{margin:0}a{color:inherit}
+.band{padding-block:clamp(72px,10vw,140px);padding-inline:max(5vw,18px);position:relative}
+.wrap{max-width:1220px;margin:0 auto;position:relative}
+.over{font-size:12.5px;letter-spacing:.32em;text-transform:uppercase;font-weight:500;color:var(--jade);margin-bottom:18px}
+.bar{display:block;width:150px;height:4px;border-radius:4px;background:var(--g800);margin:26px 0}
+.lead{color:var(--muted);font-size:17px;max-width:60ch}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease) var(--d,0s),transform .9s var(--ease) var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--jade);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}.intro{display:none}}
+</style>
+</head>
+<body>
+
+<style>
+.intro{position:fixed;inset:0;z-index:200;background:radial-gradient(120% 90% at 20% 10%,#16523F 0%,#0F2E24 45%,#0A1C15 100%);display:grid;place-items:center;animation:curtain .9s cubic-bezier(.75,0,.2,1) 1.35s forwards;pointer-events:none}
+.intro div{text-align:center}
+.intro img{width:min(230px,52vw);margin:0 auto;animation:pop 1s var(--ease) .1s both}
+.intro p{margin-top:22px;color:#fff;font-size:12px;letter-spacing:.55em;padding-left:.55em;animation:fadeup .8s var(--ease) .45s both}
+@keyframes curtain{to{transform:translateY(-100%);visibility:hidden}}
+@keyframes pop{from{opacity:0;transform:scale(.86)}}
+@keyframes fadeup{from{opacity:0;transform:translateY(14px)}}
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--jade),var(--mint));z-index:120}
+</style>
+<div class="intro" aria-hidden="true"><div><img src="amt-white.png" alt=""><p>ANDRÉ MARIANO TOHIO</p></div></div>
+<div class="prog" id="prog"></div>
+
+<style>
+nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .4s,box-shadow .4s,padding .4s;padding:20px max(5vw,18px)}
+nav.s{background:rgba(11,31,24,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-block:12px;box-shadow:0 1px 0 rgba(166,205,187,.15)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;max-width:1320px}
+nav .mono img{height:36px;width:auto}
+nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+nav ul a{color:rgba(255,255,255,.78);text-decoration:none;font-size:14px;position:relative;padding:8px 0;display:block}
+nav ul a::after{content:"";position:absolute;left:0;bottom:2px;height:1.5px;width:100%;background:var(--mint);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+nav ul a:hover{color:#fff}nav ul a:hover::after{transform:scaleX(1);transform-origin:left}
+nav .nb{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:40px;background:#fff;color:var(--g800);font-size:14px;font-weight:600;text-decoration:none;transition:transform .3s}
+nav .nb:hover{transform:translateY(-2px)}
+@media(max-width:980px){nav ul{display:none}}
+</style>
+<nav id="nav" aria-label="Navigation principale">
+ <div class="wrap">
+  <a class="mono" href="#top" aria-label="Retour en haut"><img src="amt-white.png" alt="Monogramme AMT"></a>
+  <ul>
+   <li><a href="#apropos">À propos</a></li>
+   <li><a href="#expertises">Expertises</a></li>
+   <li><a href="#services">Services</a></li>
+   <li><a href="#interventions">Interventions</a></li>
+   <li><a href="#realisations">Réalisations</a></li>
+   <li><a href="#parcours">Parcours</a></li>
+   <li><a href="#onze">Le Onze du Bénin</a></li>
+  </ul>
+  <a class="nb" href="https://calendar.app.google/SjCxGNrbbnTkbydL6" target="_blank" rel="noopener">Prendre rendez-vous</a>
+ </div>
+</nav>
+
+<style>
+.hero{position:relative;min-height:100svh;background:radial-gradient(110% 80% at 15% 0%,#17543F 0%,#0F2E24 42%,#0A1C15 100%);color:#fff;overflow:hidden;display:flex;flex-direction:column}
+.hero .in{flex:1;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(24px,4vw,64px);align-items:center;max-width:1320px;width:100%;margin:0 auto;padding:clamp(120px,15vh,170px) max(5vw,18px) clamp(110px,14vh,160px);position:relative;z-index:2}
+.hero .over{color:var(--mint)}
+.hero h1{font-size:clamp(46px,7vw,98px);line-height:1.02}
+.hero h1 .l{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .l span{display:inline-block;animation:rise 1.1s var(--ease) both}
+.hero h1 .l:nth-child(1) span{animation-delay:1.55s}.hero h1 .l:nth-child(2) span{animation-delay:1.7s}
+.hero h1 b{font-weight:700}
+.hero .bar{background:var(--mint);transform-origin:0;animation:grow 1s var(--ease) 2s both}
+.hero .tags{font-size:clamp(17px,1.6vw,20px);font-weight:500;line-height:1.5}
+.hero .tags span{display:block;font-weight:300;color:rgba(255,255,255,.75)}
+.hero .pitch{margin-top:20px;color:rgba(255,255,255,.7);max-width:50ch}
+.hero .ani{animation:fadeup 1s var(--ease) both}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border-radius:52px;font-size:15px;font-weight:500;text-decoration:none;transition:transform .35s var(--ease),background .35s,color .35s,box-shadow .35s}
+.btn svg{width:18px;height:18px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn.w{background:#fff;color:var(--g800)}.btn.w:hover{transform:translateY(-3px);box-shadow:0 14px 30px -12px rgba(0,0,0,.5)}
+.btn.o{border:1px solid rgba(255,255,255,.35);color:#fff}.btn.o:hover{background:rgba(255,255,255,.08);border-color:#fff}
+@keyframes rise{from{transform:translateY(105%)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes float{50%{transform:translateY(-14px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pic{position:relative;justify-self:center;width:min(100%,470px);animation:fadeup 1.2s var(--ease) 1.6s both}
+.arch{position:relative;aspect-ratio:4/5;border-radius:240px 240px 28px 28px;overflow:hidden;background:#151515;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:58% 18%;transform:scale(1.08);transition:transform 1.2s var(--ease)}
+.pic:hover .arch img{transform:scale(1.12)}
+.ring{position:absolute;inset:-22px;border-radius:262px 262px 44px 44px;border:1px solid rgba(166,205,187,.35);pointer-events:none}
+.ring2{position:absolute;width:140px;height:140px;right:-46px;top:12%;border:1px dashed rgba(166,205,187,.45);border-radius:50%;animation:spin 30s linear infinite}
+.chip{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 18px 12px 12px;border-radius:16px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;font-size:13px;line-height:1.35;animation:float 6s ease-in-out infinite}
+.chip b{display:block;font-weight:600;font-size:14px}
+.chip i{flex:none;width:40px;height:40px;border-radius:12px;background:#fff;display:grid;place-items:center}
+.chip i img{width:30px}
+.chip i svg{width:20px;height:20px;stroke:var(--g800)}
+.chip.c1{left:-58px;bottom:16%}
+.chip.c2{right:-40px;bottom:-14px;animation-delay:-3s}
+.scales{position:absolute;right:3%;bottom:90px;width:clamp(200px,24vw,340px);color:rgba(166,205,187,.08);z-index:1}
+.deco{position:absolute;border:1px solid rgba(166,205,187,.3);border-radius:50%;z-index:1;animation:float 9s ease-in-out infinite}
+.tri{position:absolute;width:0;height:0;border-left:9px solid rgba(166,205,187,.45);border-top:6px solid transparent;border-bottom:6px solid transparent;z-index:1;animation:float 7s ease-in-out infinite}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(60px,9vw,130px);z-index:3}
+.scroll-hint{position:absolute;left:50%;bottom:clamp(70px,10vw,140px);transform:translateX(-50%);z-index:4;width:26px;height:42px;border:1.5px solid rgba(255,255,255,.4);border-radius:20px}
+.scroll-hint::after{content:"";position:absolute;left:50%;top:8px;width:3px;height:8px;margin-left:-1.5px;border-radius:3px;background:#fff;animation:sh 1.8s ease-in-out infinite}
+@keyframes sh{60%{transform:translateY(12px);opacity:0}}
+@media(max-width:900px){.hero .in{grid-template-columns:1fr;padding-top:130px}.pic{order:-1;width:min(78%,360px)}.chip.c1{left:-30px}.chip.c2{right:-24px}.ring2{right:-30px;width:100px;height:100px}.scroll-hint{display:none}}
+@media(max-width:480px){.chip{font-size:12px;padding:9px 12px 9px 9px}.chip i{width:32px;height:32px}.chip.c1{left:-14px}.chip.c2{right:-10px}}
+</style>
+<header class="hero" id="top">
+ <div class="grain"></div>
+ <svg class="scales" viewBox="0 0 200 170" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="100" cy="14" r="6"/><path d="M100 20v122M74 142h52M60 154h80M34 40h132M100 40v0"/><path d="M38 40 16 92M38 40l22 52M162 40l-22 52M162 40l22 52"/><path d="M10 92q28 26 56 0zM134 92q28 26 56 0z"/></svg>
+ <span class="deco" style="width:44px;height:44px;left:2.5%;bottom:22%"></span>
+ <span class="deco" style="width:14px;height:14px;left:46%;top:16%;animation-delay:-4s"></span>
+ <span class="deco" style="width:26px;height:26px;left:47%;bottom:30%;animation-delay:-2s"></span>
+ <span class="tri" style="left:52%;top:30%"></span>
+ <span class="tri" style="right:6%;top:18%;animation-delay:-3s"></span>
+ <div class="in">
+  <div>
+   <p class="over ani" style="animation-delay:1.45s">Juriste du numérique &amp; du sport</p>
+   <h1><span class="l"><span>André</span></span><span class="l"><span>Mariano <b>TOHIO</b></span></span></h1>
+   <span class="bar"></span>
+   <p class="tags ani" style="animation-delay:2.05s">Conformité · IA · Éthique<span>Protection des données personnelles</span></p>
+   <p class="pitch ani" style="animation-delay:2.2s">J'accompagne les entreprises, les institutions et les organisations sportives dans l'adoption responsable des technologies, avec rigueur juridique et sens de l'éthique.</p>
+   <div class="cta ani" style="animation-delay:2.35s">
+    <a class="btn w" href="https://calendar.app.google/SjCxGNrbbnTkbydL6" target="_blank" rel="noopener">Prendre rendez-vous <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn o" href="#realisations">Découvrir mes réalisations</a>
+   </div>
+  </div>
+  <div class="pic">
+   <span class="ring"></span><span class="ring2"></span>
+   <div class="arch" id="arch"><img src="hero.jpg" alt="Portrait d'André Mariano Tohio en costume bleu marine, bras croisés"></div>
+   <div class="chip c1"><i><img src="logo-cnos-embleme.png" alt="" style="width:auto;height:32px"></i><div><b>Formation CNOS-BEN</b>Juillet 2026</div></div>
+   <a class="chip c2" href="https://leonzedubenin.com/" target="_blank" rel="noopener" style="text-decoration:none" aria-label="Le Onze du Bénin, site officiel"><i><img src="onze-jaune.png" alt=""></i><div><b>Fondateur</b>Le Onze du Bénin</div></a>
+  </div>
+ </div>
+ <svg class="wave" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70C220 140 420 10 720 50s520 90 720 10v70H0z" fill="rgba(255,255,255,.18)"/><path d="M0 95C260 150 470 40 760 75s480 70 680 15v40H0z" fill="#fff"/></svg>
+</header>
+
+<style>
+.mq{overflow:hidden;padding-block:clamp(26px,4vw,46px);border-bottom:1px solid var(--line)}
+.mq div{display:flex;width:max-content;animation:mq 42s linear infinite}
+.mq span{font-size:clamp(34px,5.4vw,74px);font-weight:600;white-space:nowrap;padding-right:.5em;line-height:1.1}
+.mq span:nth-child(odd){color:transparent;-webkit-text-stroke:1.2px var(--g700)}
+.mq span:nth-child(even){color:var(--g800)}
+.mq span::after{content:"•";padding-left:.5em;color:var(--jade);-webkit-text-stroke:0}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<style>
+#apropos .wrap{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(40px,7vw,100px);align-items:center}
+.ph{position:relative;padding:0 26px 26px 0}
+.ph::before{content:"";position:absolute;inset:26px 0 0 26px;border-radius:24px;background:linear-gradient(140deg,var(--g700),var(--g900))}
+.ph .im{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5}
+.ph .im img{width:100%;height:100%;object-fit:cover;object-position:52% 40%;transition:transform 1.2s var(--ease)}
+.ph:hover .im img{transform:scale(1.05)}
+.ph .stamp{position:absolute;right:-6px;top:28px;width:120px;height:120px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 18px 40px -16px rgba(15,46,36,.45)}
+.ph .stamp svg{position:absolute;inset:0;animation:spin 22s linear infinite}
+.ph .stamp img{width:60px}
+#apropos h2 b{color:var(--g800)}
+#apropos .txt p.c{color:var(--muted)}
+#apropos .txt p+p{margin-top:16px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:40px;padding-top:30px;border-top:1px solid var(--line)}
+.facts b{display:block;font-size:clamp(30px,3.3vw,44px);font-weight:600;color:var(--g800);line-height:1}
+.facts span{display:block;font-size:13px;color:var(--muted);margin-top:8px;line-height:1.45}
+@media(max-width:900px){#apropos .wrap{grid-template-columns:1fr}.ph{max-width:460px}}
+@media(max-width:560px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="apropos" class="band">
+ <div class="wrap">
+  <div class="ph rv">
+   <div class="im"><img src="expo.jpg" alt="André Mariano Tohio en veste bleu ciel devant une toile abstraite"></div>
+   <div class="stamp" aria-hidden="true">
+    <svg viewBox="0 0 120 120"><defs><path id="cp" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text font-size="9.6" letter-spacing="3.1" fill="#0F2E24" font-family="Poppins,sans-serif" font-weight="500"><textPath href="#cp">DROIT · NUMÉRIQUE · SPORT · ÉTHIQUE ·</textPath></text></svg>
+    <img src="amt-green.png" alt="">
+   </div>
+  </div>
+  <div class="txt">
+   <p class="over rv">À propos</p>
+   <h2 class="rv" style="--d:.08s">Le droit au service <b>de l'innovation responsable</b></h2>
+   <span class="bar rv" style="--d:.14s"></span>
+   <p class="c rv" style="--d:.2s">Juriste béninois en droit des affaires, André Mariano Tohio s'est spécialisé dans le droit du numérique, la protection des données personnelles, la conformité et l'intelligence artificielle. Diplômé en droit du sport, il apporte une lecture transversale des enjeux juridiques auxquels font face les organisations.</p>
+   <p class="c rv" style="--d:.26s">Formé entre le Bénin et la France, il a exercé en cabinet d'avocats, en cabinet de conseil et au sein d'une administration sociale française. Sa marque de fabrique : rendre les exigences juridiques claires et applicables pour celles et ceux qui dirigent au quotidien.</p>
+   <div class="facts rv" style="--d:.32s">
+    <div><b data-n="4">4</b><span>diplômes en droit et en protection des données</span></div>
+    <div><b data-n="2018">2018</b><span>création du média Le Onze du Bénin</span></div>
+    <div><b data-n="3">3</b><span>sites web mis en conformité</span></div>
+    <div><b data-n="5">5</b><span>certifications en conformité et protection des données</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+#refs{padding-block:clamp(56px,7vw,96px);background:var(--paper)}
+#refs .head{text-align:center;margin-bottom:40px}
+.lgs{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.lgs>*{flex:0 1 calc(25% - 11px)}
+a.lgo{text-decoration:none}
+.lgs>*{display:grid;place-items:center;height:164px;padding:16px;border-radius:20px;background:#fff;border:1px solid var(--line);transition:transform .5s var(--ease),box-shadow .5s,border-color .5s}
+.lgs img{max-height:104px;max-width:94%;width:auto;transition:transform .5s var(--ease)}
+.lgs>*:hover{transform:translateY(-6px);border-color:var(--mint);box-shadow:0 24px 50px -28px rgba(15,46,36,.4)}
+.lgs>*:hover img{transform:scale(1.06)}
+@media(max-width:900px){.lgs>*{flex-basis:calc(33.33% - 10px)}}
+@media(max-width:520px){.lgs>*{flex-basis:calc(50% - 7px);height:116px}.lgs img{max-height:80px}}
+</style>
+<section id="refs" class="band" aria-label="Ils nous font confiance">
+ <div class="wrap">
+  <div class="head"><p class="over rv">Références</p><h2 class="rv" style="--d:.08s">Ils nous <b>font confiance</b></h2></div>
+  <div class="lgs" id="lgs"></div>
+ </div>
+</section>
+
+<style>
+#expertises{background:radial-gradient(90% 70% at 85% 0%,#17543F 0%,#0F2E24 45%,#0A1C15 100%);color:#fff;overflow:hidden}
+#expertises .over{color:var(--mint)}
+#expertises .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:56px}
+#expertises .head p{color:rgba(255,255,255,.65);max-width:42ch}
+.xg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.xc{position:relative;padding:34px 28px 30px;border-radius:24px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);overflow:hidden;transition:transform .5s var(--ease),border-color .5s,background .5s}
+.xc::before{content:"";position:absolute;inset:0;background:radial-gradient(360px circle at var(--x,50%) var(--y,0%),rgba(166,205,187,.16),transparent 60%);opacity:0;transition:opacity .4s}
+.xc:hover{transform:translateY(-8px);border-color:rgba(166,205,187,.4);background:rgba(255,255,255,.06)}
+.xc:hover::before{opacity:1}
+.xc .ic{width:58px;height:58px;border-radius:16px;background:#fff;display:grid;place-items:center;margin-bottom:28px;transition:transform .5s var(--ease)}
+.xc:hover .ic{transform:rotate(-8deg) scale(1.06)}
+.xc .ic svg{width:28px;height:28px;stroke:var(--g800)}
+.xc h3{color:#fff;margin-bottom:12px}
+.xc p{color:rgba(255,255,255,.66);font-size:14.5px;line-height:1.65}
+.xc ul{list-style:none;margin:22px 0 0;padding:0;font-size:13.5px}
+.xc li{padding:9px 0;border-top:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.88);display:flex;gap:10px}
+.xc li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--mint);margin-top:9px}
+@media(max-width:1020px){.xg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.xg{grid-template-columns:1fr}}
+</style>
+<section id="expertises" class="band">
+ <div class="grain"></div>
+ <div class="wrap">
+  <div class="head">
+   <div><p class="over rv">Expertises</p><h2 class="rv" style="--d:.08s">Quatre domaines,<br><b>une même exigence</b></h2></div>
+   <p class="rv" style="--d:.16s">Une expertise juridique pensée pour l'opérationnel : identifier les risques, poser des règles claires et accompagner leur mise en œuvre.</p>
+  </div>
+  <div class="xg" id="xg"></div>
+ </div>
+</section>
+
+<style>
+#services{background:#fff}
+#services .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:56px}
+.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.sv{position:relative;display:flex;flex-direction:column;padding:34px 30px 30px;border-radius:24px;border:1px solid var(--line);background:#fff;overflow:hidden;isolation:isolate;transition:transform .5s var(--ease),box-shadow .5s,border-color .5s}
+.sv::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 90% at 100% 0%,#17543F,#0F2E24 55%,#0A1C15);transform:translateY(101%);transition:transform .7s var(--ease)}
+.sv:hover,.sv:focus-within{transform:translateY(-8px);border-color:transparent;box-shadow:0 34px 70px -34px rgba(15,46,36,.6)}
+.sv:hover::before,.sv:focus-within::before{transform:none}
+.sv .ic{width:56px;height:56px;border-radius:16px;background:var(--paper);display:grid;place-items:center;margin-bottom:26px;transition:background .5s}
+.sv .ic svg{width:27px;height:27px;stroke:var(--g800)}
+.sv h3{font-size:20px;color:var(--g800);margin-bottom:10px;transition:color .5s}
+.sv p{font-size:14.5px;color:var(--muted);transition:color .5s}
+.sv ul{list-style:none;margin:20px 0 26px;padding:0;font-size:14px;flex:1}
+.sv li{display:flex;gap:10px;padding:7px 0;color:var(--ink);transition:color .5s}
+.sv li::before{content:"";flex:none;width:16px;height:16px;margin-top:4px;border-radius:50%;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232E8B67' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/11px no-repeat}
+.sv a{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;border-radius:46px;border:1px solid var(--g800);color:var(--g800);text-decoration:none;font-size:14px;font-weight:600;transition:background .4s,color .4s,border-color .4s}
+.sv a svg{width:17px;height:17px;transition:transform .4s var(--ease)}
+.sv:hover .ic,.sv:focus-within .ic{background:#fff}
+.sv:hover h3,.sv:focus-within h3,.sv:hover li,.sv:focus-within li{color:#fff}
+.sv:hover p,.sv:focus-within p{color:rgba(255,255,255,.72)}
+.sv:hover a,.sv:focus-within a{background:#fff;border-color:#fff;color:var(--g800)}
+.sv a:hover svg{transform:translateX(4px)}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:56px;border-radius:24px;background:var(--paper);overflow:hidden}
+.how div{padding:26px 24px;position:relative}
+.how div+div{border-left:1px solid var(--line)}
+.how b{display:block;font-size:16px;font-weight:600;color:var(--g800);margin-bottom:4px}
+.how span{font-size:13.5px;color:var(--muted);line-height:1.55;display:block}
+.how small{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--jade);font-weight:500;margin-bottom:10px}
+@media(max-width:1020px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}.how{grid-template-columns:repeat(2,minmax(0,1fr))}.how div:nth-child(3){border-left:0}.how div:nth-child(n+3){border-top:1px solid var(--line)}}
+.dsub{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin:80px 0 30px}
+.dsub h3{font-size:clamp(28px,3.2vw,40px);font-weight:300;color:var(--g800);line-height:1.1}
+.dsub h3 b{font-weight:700}
+.dp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.pn{border-radius:24px;border:1px solid var(--line);overflow:hidden;background:#fff;transition:box-shadow .5s,transform .5s var(--ease)}
+.pn:hover{box-shadow:0 34px 70px -40px rgba(15,46,36,.5);transform:translateY(-4px)}
+.pn .hd{position:relative;overflow:hidden;display:flex;gap:18px;align-items:center;padding:30px 30px 26px;background:radial-gradient(120% 140% at 0% 0%,#17543F,#0F2E24 55%,#0A1C15);color:#fff}
+.pn .hd::after{content:"";position:absolute;right:-50px;top:-50px;width:170px;height:170px;border-radius:50%;border:1px solid rgba(166,205,187,.25)}
+.pn .hd .ic{flex:none;width:58px;height:58px;border-radius:16px;background:#fff;display:grid;place-items:center}
+.pn .hd .ic svg{width:28px;height:28px;stroke:var(--g800)}
+.pn h4{margin:0;font-size:22px;font-weight:600;line-height:1.2}
+.pn .hd p{font-size:13.5px;color:rgba(255,255,255,.7);margin-top:4px}
+.pn ul{list-style:none;margin:0;padding:8px 30px 4px}
+.pn li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.55;color:var(--ink)}
+.pn li:last-child{border-bottom:0}
+.pn li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232E8B67' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
+.pn .ft{padding:18px 30px 28px}
+.go{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:48px;background:var(--g800);color:#fff;text-decoration:none;font-size:14px;font-weight:600;transition:background .4s,transform .4s var(--ease)}
+.go:hover{background:var(--g700);transform:translateY(-2px)}
+.go svg{width:18px;height:18px}
+@media(max-width:900px){.dp{grid-template-columns:1fr}}
+@media(max-width:600px){.sg{grid-template-columns:1fr}.how{grid-template-columns:1fr}.how div+div{border-left:0;border-top:1px solid var(--line)}}
+</style>
+<section id="services" class="band">
+ <div class="wrap">
+  <div class="head">
+   <div><p class="over rv">Services</p><h2 class="rv" style="--d:.08s">Ce que je peux faire <b>pour votre organisation</b></h2></div>
+   <p class="lead rv" style="--d:.16s;max-width:46ch">Entreprises, institutions, associations, fédérations et clubs : un accompagnement sur mesure, du diagnostic à la mise en œuvre.</p>
+  </div>
+  <div class="sg" id="sg"></div>
+  <div class="dsub"><h3 class="rv">Domaines <b>d'intervention</b></h3><p class="lead rv" style="--d:.08s;max-width:46ch">Deux champs d'expertise, couverts de bout en bout : du conseil stratégique à la mise en œuvre opérationnelle.</p></div>
+  <div class="dp" id="dp"></div>
+  <div class="how rv" id="how"></div>
+ </div>
+</section>
+
+<style>
+#interventions .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,90px);align-items:center}
+.cn{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px}
+.cn .a{grid-row:span 2;border-radius:24px;overflow:hidden;aspect-ratio:2/3}
+.cn .b{border-radius:20px;overflow:hidden;aspect-ratio:1}
+.cn img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.cn div:hover img{transform:scale(1.06)}
+.cn .date{border-radius:20px;background:linear-gradient(150deg,var(--g700),var(--g900));color:#fff;padding:22px;display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:1}
+.cn .date b{font-size:clamp(46px,5vw,64px);font-weight:600;line-height:1}
+.cn .date span{font-size:14px;color:var(--mint);line-height:1.4}
+.cn small{grid-column:1/-1;font-size:12.5px;color:var(--muted)}
+.ilg{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.ilg span{display:grid;place-items:center;height:88px;padding:10px 18px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.ilg img{max-height:70px;width:auto}
+.ilg span:first-child img{max-height:52px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+.meta span{font-size:13px;font-weight:500;padding:7px 14px;border-radius:30px;background:var(--paper);color:var(--g800)}
+.tp{list-style:none;padding:0;margin:28px 0 0}
+.tp li{display:flex;gap:16px;align-items:flex-start;padding:15px 0;border-top:1px solid var(--line);font-size:15.5px}
+.tp li svg{flex:none;width:26px;height:26px;padding:5px;border-radius:50%;background:var(--g800);stroke:#fff;margin-top:1px}
+@media(max-width:900px){#interventions .wrap{grid-template-columns:1fr}.cn{max-width:560px}}
+</style>
+<section id="interventions" class="band">
+ <div class="wrap">
+  <div>
+   <p class="over rv">Intervention phare</p>
+   <h2 class="rv" style="--d:.08s">Former les dirigeants du sport béninois <b>à la protection des données</b></h2>
+   <div class="ilg rv" style="--d:.12s"><span><img src="logo-cnos.png" alt="Comité national olympique et sportif béninois"></span><span><img src="logo-os.png" alt="Solidarité Olympique"></span></div>
+   <div class="meta rv" style="--d:.16s"><span>Présidents de fédérations</span><span>Secrétaires généraux</span></div>
+   <p class="lead rv" style="--d:.2s">À l'invitation du Comité national olympique et sportif béninois, il a animé une session de formation pour renforcer les compétences des responsables du mouvement sportif en gouvernance et en protection des données. L'objectif : rendre les exigences juridiques accessibles à ceux qui pilotent les organisations au quotidien.</p>
+   <ul class="tp" id="tp"></ul>
+  </div>
+  <div class="cn rv" style="--d:.1s">
+   <div class="a"><img src="cnos1.jpg" alt="André Mariano Tohio animant la formation au CNOS-BEN"></div>
+   <div class="date"><b>09</b><span>juillet 2026<br>Siège du CNOS-BEN</span></div>
+   <div class="b"><img src="cnos3.jpg" alt="Session de formation devant le kakemono du CNOS-BEN" style="object-position:40% 50%"></div>
+   <small>Photos © CNOS BEN</small>
+  </div>
+ </div>
+</section>
+
+<style>
+.mf{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:#0D0D0D;color:#fff;position:relative;overflow:hidden}
+.mf .im{position:relative;min-height:520px}
+.mf .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.mf .im::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 55%,#0D0D0D)}
+.mf .tx{padding:clamp(56px,8vw,120px) max(5vw,18px) clamp(56px,8vw,120px) clamp(24px,4vw,60px);display:flex;flex-direction:column;justify-content:center;background:radial-gradient(80% 90% at 100% 100%,rgba(26,90,68,.55),transparent 70%)}
+.mf .q{font-size:clamp(28px,3.6vw,48px);font-weight:300;line-height:1.2}
+.mf .q b{font-weight:600;color:var(--mint)}
+.mf .bar{background:var(--mint)}
+.mf p.s{color:rgba(255,255,255,.65);max-width:52ch}
+@media(max-width:820px){.mf{grid-template-columns:1fr}.mf .im{min-height:380px}.mf .im::after{background:linear-gradient(180deg,transparent 55%,#0D0D0D)}}
+</style>
+<section class="mf" aria-label="Conviction">
+ <div class="im"><img src="portrait2.jpg" alt="Portrait d'André Mariano Tohio, cravate bordeaux, sur fond noir"></div>
+ <div class="tx">
+  <p class="over rv" style="color:var(--mint)">Sa conviction</p>
+  <p class="q rv" style="--d:.08s">Innover, oui. Mais toujours avec <b>gouvernance</b>, <b>responsabilité</b> et <b>éthique</b>.</p>
+  <span class="bar rv" style="--d:.14s"></span>
+  <p class="s rv" style="--d:.2s">Pour lui, l'adoption des nouvelles technologies n'a de valeur que si elle place la conformité et les principes éthiques au cœur des décisions des entreprises et des institutions.</p>
+ </div>
+</section>
+
+<style>
+#realisations{background:var(--paper)}
+#realisations .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:52px}
+.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.br{border-radius:20px;background:#fff;border:1px solid var(--line);overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s}
+.br:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(15,46,36,.35)}
+.br .top{display:flex;align-items:center;gap:6px;padding:12px 16px;background:var(--g800)}
+.br .top i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.3)}
+.br .top span{margin-left:10px;flex:1;height:22px;border-radius:12px;background:rgba(255,255,255,.1);color:rgba(255,255,255,.75);font-size:11.5px;display:flex;align-items:center;padding:0 12px;white-space:nowrap;overflow:hidden}
+.br .bd{padding:28px 24px 26px;display:flex;gap:18px;align-items:flex-start}
+.br .bd .cl-l{flex:none;width:72px;height:72px;border-radius:18px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;padding:8px}
+.br .bd .cl-l img{max-width:100%;max-height:100%;width:auto}
+.br h3{font-size:20px;color:var(--g800)}
+.br p{font-size:14px;color:var(--muted);margin-top:4px}
+.fl{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.fi{border-radius:20px;padding:28px 26px;background:linear-gradient(150deg,var(--g700),var(--g900));color:#fff;position:relative;overflow:hidden;transition:transform .5s var(--ease)}
+.fi:hover{transform:translateY(-8px)}
+.fi::after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;border:1px solid rgba(166,205,187,.25)}
+.fi small{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mint)}
+.fi h3{margin:12px 0 8px;font-size:19px}
+.fi p{font-size:14px;color:rgba(255,255,255,.7)}
+@media(max-width:900px){.rg,.fl{grid-template-columns:1fr}}
+</style>
+<section id="realisations" class="band">
+ <div class="wrap">
+  <div class="head">
+   <div><p class="over rv">Réalisations</p><h2 class="rv" style="--d:.08s">Du conseil <b>à la transmission</b></h2></div>
+   <p class="lead rv" style="--d:.16s;max-width:44ch">Des missions concrètes de mise en conformité et des formations destinées aux acteurs du sport.</p>
+  </div>
+  <div class="rg" id="rg"></div>
+  <div class="fl" id="fl"></div>
+ </div>
+</section>
+
+<style>
+.ed{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(40px,7vw,100px)}
+.ed .st{position:sticky;top:110px;align-self:start}
+.dg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.dc{position:relative;padding:30px 26px;border-radius:20px;border:1px solid var(--line);background:#fff;overflow:hidden;transition:border-color .4s,transform .5s var(--ease)}
+.dc::before{content:"";position:absolute;left:0;top:0;height:4px;width:100%;background:linear-gradient(90deg,var(--g800),var(--jade));transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
+.dc:hover{transform:translateY(-6px);border-color:var(--mint)}
+.dc:hover::before{transform:scaleX(1)}
+.dc .sl{height:72px;display:flex;align-items:center;margin-bottom:22px;padding-bottom:18px;border-bottom:1px dashed var(--line)}
+.dc .sl img{max-height:56px;max-width:82%;width:auto}
+.dc .sl svg{width:44px;height:44px;stroke:var(--jade)}
+.dc h3{color:var(--g800);font-size:18px}
+.dc p{font-size:14px;color:var(--muted);margin-top:8px}
+.dc span{display:inline-block;margin-top:16px;font-size:12px;font-weight:500;padding:5px 12px;border-radius:20px;background:var(--paper);color:var(--g800)}
+.certs{margin-top:44px}
+.certs h3{font-size:clamp(24px,2.6vw,30px);font-weight:300;color:var(--g800);margin-bottom:18px}
+.certs h3 b{font-weight:700}
+.cl2{display:grid;gap:12px}
+.ce{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 20px;border-radius:18px;border:1px solid var(--line);background:#fff;transition:transform .45s var(--ease),border-color .45s}
+.ce:hover{transform:translateX(6px);border-color:var(--mint)}
+.ce .bd{width:52px;height:52px;border-radius:14px;background:linear-gradient(150deg,var(--g700),var(--g900));display:grid;place-items:center}
+.ce .bd svg{width:26px;height:26px;stroke:#fff}
+.ce b{display:block;font-size:15.5px;font-weight:600;color:var(--g800);line-height:1.35}
+.ce small{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.ce time{font-size:12.5px;font-weight:500;padding:6px 12px;border-radius:20px;background:var(--paper);color:var(--g800);white-space:nowrap}
+@media(max-width:560px){.ce{grid-template-columns:44px minmax(0,1fr)}.ce .bd{width:44px;height:44px}.ce time{grid-column:2;justify-self:start}}
+@media(max-width:900px){.ed{grid-template-columns:1fr}.ed .st{position:static}}
+@media(max-width:560px){.dg{grid-template-columns:1fr}}
+</style>
+<section id="formation" class="band">
+ <div class="wrap ed">
+  <div class="st">
+   <p class="over rv">Formation</p>
+   <h2 class="rv" style="--d:.08s">Un socle académique <b>exigeant</b></h2>
+   <span class="bar rv" style="--d:.14s"></span>
+   <p class="lead rv" style="--d:.2s">Une formation en droit des affaires, complétée par des spécialisations en numérique, en droit du sport et en management de la protection des données, et enrichie de certifications délivrées notamment par la CNIL, le SGDSN et Bpifrance.</p>
+  </div>
+  <div>
+   <div class="dg" id="dg"></div>
+   <div class="certs"><h3 class="rv">Licences <b>et certifications</b></h3><div class="cl2" id="cl2"></div></div>
+  </div>
+ </div>
+</section>
+
+<style>
+#parcours{background:linear-gradient(180deg,#fff,var(--paper))}
+#parcours .head{text-align:center;max-width:720px;margin:0 auto 70px}
+#parcours .head .bar{margin-inline:auto}
+.tl{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.tl::before{content:"";position:absolute;left:0;right:0;top:38px;height:2px;background:var(--line)}
+.tl .ln{position:absolute;left:0;right:0;top:38px;height:2px;background:linear-gradient(90deg,var(--g800),var(--jade));transform:scaleX(0);transform-origin:left;transition:transform 1.8s var(--ease) .2s}
+.tl.in .ln{transform:scaleX(1)}
+.ts{position:relative;padding-top:104px}
+.ts .dot{position:absolute;top:0;left:0;width:78px;height:78px;border-radius:20px;background:#fff;border:2px solid var(--g800);display:grid;place-items:center;font-weight:600;color:var(--g800);font-size:13px;box-shadow:0 0 0 8px #fff;overflow:hidden}
+.ts .dot img{height:62px;width:auto}
+.ts .dot img.full{width:100%;height:100%;object-fit:contain}
+.ts .dot:has(img.full){background:#0F2D51}
+.ts .pl{font-size:13px;font-weight:500;color:var(--jade);letter-spacing:.06em}
+.ts h3{font-size:24px;font-weight:600;color:var(--g800);margin:6px 0 10px}
+.ts p{font-size:14.5px;color:var(--muted);max-width:38ch}
+@media(max-width:820px){.tl{grid-template-columns:1fr;gap:40px;padding-left:102px}.tl::before,.tl .ln{left:38px;right:auto;top:0;bottom:0;width:2px;height:auto}.tl .ln{transform:scaleY(0);transform-origin:top}.tl.in .ln{transform:scaleY(1)}.ts{padding-top:0}.ts .dot{left:-102px}}
+</style>
+<section id="parcours" class="band">
+ <div class="wrap">
+  <div class="head">
+   <p class="over rv">Parcours professionnel</p>
+   <h2 class="rv" style="--d:.08s">Du cabinet d'avocats <b>à l'institution</b></h2>
+   <span class="bar rv" style="--d:.14s"></span>
+  </div>
+  <div class="tl rv" id="tl"><span class="ln"></span></div>
+ </div>
+</section>
+
+<style>
+#galerie{background:var(--g900);color:#fff;padding-inline:0;overflow:hidden}
+#galerie .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;padding-inline:max(5vw,18px);max-width:1320px;margin:0 auto 44px}
+#galerie .over{color:var(--mint)}
+.nv{display:flex;gap:10px}
+.nv button{width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .3s,color .3s}
+.nv button:hover{background:#fff;color:var(--g900)}
+.nv svg{width:20px;height:20px}
+.tk{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(5vw,18px) 10px;scrollbar-width:none;scroll-padding-inline:max(5vw,18px)}
+.tk::-webkit-scrollbar{display:none}
+.tk figure{flex:none;margin:0;scroll-snap-align:start;position:relative;height:clamp(320px,44vw,520px);border-radius:22px;overflow:hidden}
+.tk img{height:100%;width:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.tk figure:hover img{transform:scale(1.06)}
+.tk figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 22px 20px;background:linear-gradient(transparent,rgba(8,23,15,.88));font-size:14px;line-height:1.45}
+.tk figcaption b{display:block;font-weight:600;font-size:15.5px}
+.tk figcaption span{color:rgba(255,255,255,.7);font-size:12.5px}
+</style>
+<section id="galerie" class="band" aria-label="Galerie">
+ <div class="head">
+  <div><p class="over rv">En images</p><h2 class="rv" style="--d:.08s">Sur le terrain, <b>au pupitre</b></h2></div>
+  <div class="nv"><button type="button" id="pv" aria-label="Photo précédente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" id="nx" aria-label="Photo suivante"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+ </div>
+ <div class="tk" id="tk" tabindex="0" aria-label="Galerie de photos, faire défiler horizontalement"></div>
+</section>
+
+<style>
+#onze{background:radial-gradient(90% 90% at 0% 50%,#17543F,#0F2E24 55%,#0A1C15);color:#fff;overflow:hidden}
+#onze .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:center}
+.lg{position:relative;width:clamp(230px,28vw,340px);aspect-ratio:1;display:grid;place-items:center}
+.lg svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 26s linear infinite}
+.lg img{width:62%;border-radius:50%;box-shadow:0 0 0 14px rgba(255,239,0,.08),0 30px 70px -20px rgba(0,0,0,.6);transition:transform .8s var(--ease)}
+.lg:hover img{transform:rotate(-10deg) scale(1.05)}
+#onze .over{color:#FFEF00}
+#onze p.c{color:rgba(255,255,255,.7);max-width:60ch}
+#onze p.c+p.c{margin-top:14px}
+#onze .bar{background:#FFEF00}
+.oz-btn{display:inline-flex;align-items:center;gap:10px;margin-top:28px;min-height:50px;padding:0 24px;border-radius:50px;background:#FFEF00;color:#0F2E24;font-weight:600;font-size:15px;text-decoration:none;transition:transform .35s var(--ease),box-shadow .35s}
+.oz-btn:hover{transform:translateY(-3px);box-shadow:0 16px 34px -14px rgba(255,239,0,.55)}
+.oz-btn svg{width:18px;height:18px}
+a.lg{text-decoration:none}
+@media(max-width:760px){#onze .wrap{grid-template-columns:1fr;justify-items:start}}
+</style>
+<section id="onze" class="band">
+ <div class="grain"></div>
+ <div class="wrap">
+  <a class="lg rv" href="https://leonzedubenin.com/" target="_blank" rel="noopener" aria-label="Site officiel Le Onze du Bénin">
+   <svg viewBox="0 0 300 300" aria-hidden="true"><defs><path id="oc" d="M150 150m-128 0a128 128 0 1 1 256 0a128 128 0 1 1-256 0"/></defs><text font-size="15" letter-spacing="6.4" fill="rgba(255,255,255,.75)" font-family="Poppins,sans-serif" font-weight="500"><textPath href="#oc">LE ONZE DU BÉNIN · MÉDIA 100 % DIGITAL · DEPUIS 2018 ·</textPath></text></svg>
+   <img src="onze-jaune.png" alt="Logo du média Le Onze du Bénin">
+  </a>
+  <div>
+   <p class="over rv">Entrepreneur média</p>
+   <h2 class="rv" style="--d:.08s">Le Onze du Bénin, <b>la passion du sport national</b></h2>
+   <span class="bar rv" style="--d:.14s"></span>
+   <p class="c rv" style="--d:.2s">En 2018, il fonde Le Onze du Bénin, un média 100 % digital consacré au sport béninois. La plateforme valorise les talents, les acteurs et les grandes figures du sport national, portée par une équipe engagée et proche du terrain.</p>
+   <p class="c rv" style="--d:.26s">Cette aventure nourrit sa pratique de juriste : une connaissance de l'intérieur des médias numériques, des contenus qu'ils produisent et des données qu'ils traitent.</p>
+   <a class="oz-btn rv" style="--d:.32s" href="https://leonzedubenin.com/" target="_blank" rel="noopener">Visiter leonzedubenin.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/></svg></a>
+  </div>
+ </div>
+</section>
+
+<style>
+#contact{padding:0;background:#fff}
+.ct{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);min-height:640px;position:relative}
+.ct .lf{position:relative;color:#fff;display:grid;place-items:center;padding:80px 40px;z-index:1}
+.ct .lf::before,.ct .lf::after{content:"";position:absolute;inset:0;clip-path:ellipse(100% 115% at 0% 50%)}
+.ct .lf::after{background:radial-gradient(120% 90% at 20% 20%,#17543F,#0F2E24 50%,#0A1C15);z-index:-1}
+.ct .lf::before{background:#3E7A64;opacity:.5;transform:translateX(18px);z-index:-2}
+.ct .lf .in{text-align:center}
+.ct .lf img{width:min(240px,60vw);margin:0 auto}
+.ct .lf p{margin-top:20px;font-size:12px;letter-spacing:.5em;padding-left:.5em}
+.ct .rt{padding:clamp(60px,8vw,110px) max(5vw,18px) clamp(60px,8vw,110px) clamp(40px,5vw,80px);display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.ct .rt .scales{position:absolute;right:4%;bottom:30px;width:240px;color:rgba(15,46,36,.05)}
+.ct h2{font-size:clamp(34px,4.2vw,54px)}
+.ct h2 b{font-weight:700}
+.ct .role{font-weight:600;margin-top:4px}
+.ct .role span{display:block;font-weight:400;color:var(--muted)}
+.cl{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:22px;position:relative}
+.cl li{display:flex;gap:18px;align-items:center}
+.cl .ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--g800);display:grid;place-items:center}
+.cl .ic svg{width:20px;height:20px;stroke:#fff}
+.cl a{text-decoration:none;font-size:clamp(16px,1.6vw,19px);font-weight:500;display:block;line-height:1.4;transition:color .3s}
+.cl a:hover{color:var(--jade)}
+.cl button{margin-left:6px;font:inherit;font-size:12.5px;font-weight:500;padding:6px 14px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--g800);cursor:pointer;min-height:34px}
+.cl button:hover{border-color:var(--g800)}
+.bk{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;margin-top:30px;min-height:54px;padding:0 28px;border-radius:54px;background:var(--g800);color:#fff;text-decoration:none;font-weight:600;font-size:15px;transition:transform .35s var(--ease),background .35s;position:relative}
+.bk svg{width:20px;height:20px}
+.bk:hover{transform:translateY(-3px);background:var(--g700)}
+@media(max-width:860px){.ct{grid-template-columns:1fr}.ct .lf{padding:70px 24px 90px}.ct .lf::before,.ct .lf::after{clip-path:ellipse(130% 100% at 50% 0%)}.ct .lf::before{transform:translateY(16px)}}
+footer{background:var(--g950);color:rgba(255,255,255,.55);font-size:13px;padding:22px max(5vw,18px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+<section id="contact">
+ <div class="ct">
+  <div class="lf"><div class="grain"></div><div class="in rv"><img src="amt-white.png" alt="Monogramme AMT"><p>ANDRÉ MARIANO TOHIO</p></div></div>
+  <div class="rt">
+   <svg class="scales" viewBox="0 0 200 170" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="100" cy="14" r="6"/><path d="M100 20v122M74 142h52M60 154h80M34 40h132"/><path d="M38 40 16 92M38 40l22 52M162 40l-22 52M162 40l22 52"/><path d="M10 92q28 26 56 0zM134 92q28 26 56 0z"/></svg>
+   <p class="over rv">Contact</p>
+   <h2 class="rv" style="--d:.06s">André<br>Mariano <b>TOHIO</b></h2>
+   <span class="bar rv" style="--d:.12s"></span>
+   <p class="role rv" style="--d:.16s">Juriste du numérique &amp; du sport<span>Conformité · IA · Éthique · Protection des données personnelles</span></p>
+   <ul class="cl">
+    <li class="rv" style="--d:.2s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3v3H8z"/></svg></span><a href="https://calendar.app.google/SjCxGNrbbnTkbydL6" target="_blank" rel="noopener">Prendre rendez-vous en ligne</a></li>
+    <li class="rv" style="--d:.26s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px"><a href="mailto:tandremariano@gmail.com">tandremariano@gmail.com</a><button type="button" id="cp">Copier</button></div></li>
+    <li class="rv" style="--d:.32s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5c0-1.7 1-3 2.5-3s2.5 1 2.5 3V17"/></svg></span><a href="https://www.linkedin.com/in/andr%C3%A9-mariano-tohio-140514a8/" target="_blank" rel="noopener">linkedin.com/in/andré-mariano-tohio</a></li>
+    <li class="rv" style="--d:.36s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span><a href="portfolio-andre-mariano-tohio.pdf" download>Télécharger le portfolio (PDF)</a></li>
+   </ul>
+   <a class="bk rv" style="--d:.4s" href="https://calendar.app.google/SjCxGNrbbnTkbydL6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3v3H8z"/></svg>Réserver un créneau</a>
+  </div>
+ </div>
+</section>
+<style>
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:90;display:flex;align-items:center;gap:10px;min-height:56px;padding:0 22px 0 16px;border-radius:56px;background:var(--jade);color:#fff;text-decoration:none;font-size:14.5px;font-weight:600;box-shadow:0 18px 40px -14px rgba(8,23,15,.6);animation:fadeup .8s var(--ease) 2.6s both;transition:transform .35s var(--ease),background .35s}
+.fab:hover{transform:translateY(-3px);background:#277A5A}
+.fab svg{width:24px;height:24px;stroke:#fff}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--jade);animation:pulse 2.4s ease-out 3.4s infinite}
+@keyframes pulse{to{transform:scale(1.25);opacity:0}}
+@media(max-width:560px){.fab span{display:none}.fab{padding:0;width:56px;justify-content:center}}
+</style>
+<a class="fab" href="https://calendar.app.google/SjCxGNrbbnTkbydL6" target="_blank" rel="noopener" aria-label="Prendre rendez-vous"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3v3H8z"/></svg><span>Prendre rendez-vous</span></a>
+<style>
+.lg-ov{position:fixed;inset:0;z-index:300;background:rgba(8,23,15,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:none;overflow-y:auto;overscroll-behavior:contain;padding:clamp(16px,4vw,48px)}
+.lg-ov.on{display:block;animation:fadeup .4s var(--ease)}
+.lg-doc{max-width:820px;margin:0 auto;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
+.lg-top{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px clamp(20px,4vw,44px);background:radial-gradient(120% 140% at 0% 0%,#17543F,#0F2E24 60%,#0A1C15);color:#fff}
+.lg-top img{height:30px;width:auto}
+.lg-tabs{display:flex;gap:6px;flex-wrap:wrap}
+.lg-tabs a{color:rgba(255,255,255,.7);text-decoration:none;font-size:13.5px;padding:8px 14px;border-radius:30px;min-height:38px;display:inline-flex;align-items:center}
+.lg-tabs a.cur{background:#fff;color:var(--g800);font-weight:600}
+.lg-x{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer;display:grid;place-items:center;flex:none}
+.lg-x svg{width:18px;height:18px}
+.lg-body{padding:clamp(28px,5vw,56px) clamp(20px,5vw,60px) clamp(36px,5vw,64px)}
+.lg-body article{display:none}
+.lg-body article.cur{display:block}
+.lg-body h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+.lg-body .upd{font-size:13px;color:var(--muted)}
+.lg-body .lgi{margin:22px 0 8px;padding:18px 20px;border-radius:16px;background:var(--paper);font-size:15px;color:var(--ink)}
+.lg-body h3{font-size:17px;color:var(--g800);margin:30px 0 10px;padding-top:22px;border-top:1px solid var(--line)}
+.lg-body p,.lg-body li{font-size:15px;color:#3C4A44;line-height:1.75}
+.lg-body p+p{margin-top:10px}
+.lg-body ul{margin:8px 0 0;padding-left:20px}
+.lg-body li{margin:4px 0}
+.lg-body dl{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:8px 20px;margin:0;font-size:15px}
+.lg-body dt{color:var(--muted)}
+.lg-body dd{margin:0;color:var(--ink);font-weight:500}
+.lg-body .tbd{color:#9A6B12;font-weight:500}
+.lg-body a{color:var(--jade)}
+@media(max-width:600px){.lg-body dl{grid-template-columns:1fr;gap:2px}.lg-body dd{margin-bottom:10px}.lg-top img{display:none}}
+footer a{color:rgba(255,255,255,.8)}
+footer nav{position:static;padding:0;display:flex;gap:16px;flex-wrap:wrap;background:none;box-shadow:none}
+</style>
+<div class="lg-ov" id="lgov" role="dialog" aria-modal="true" aria-labelledby="lgtitle">
+ <div class="lg-doc">
+  <div class="lg-top">
+   <img src="amt-white.png" alt="">
+   <div class="lg-tabs"><a href="#mentions-legales" data-t="mentions-legales">Mentions légales</a><a href="#confidentialite" data-t="confidentialite">Confidentialité</a></div>
+   <button type="button" class="lg-x" id="lgx" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="lg-body">
+   <article data-t="mentions-legales">
+    <h2 id="lgtitle">Mentions <b>légales</b></h2>
+    <p class="upd">Dernière mise à jour : 13 décembre 2026</p>
+    <p class="lgi">Informations publiées conformément à l'article 1-1 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique (LCEN), dans sa rédaction issue de la loi n° 2024-449 du 21 mai 2024 (SREN), et, le cas échéant, aux dispositions du Code du numérique de la République du Bénin.</p>
+    <h3>Éditeur du site</h3>
+    <dl>
+     <dt>Nom</dt><dd>André Mariano Tohio</dd>
+     <dt>Activité</dt><dd>Juriste du numérique et du sport</dd>
+     <dt>Email</dt><dd>tandremariano@gmail.com</dd>
+     <dt>Directeur de la publication</dt><dd>André Mariano Tohio</dd>
+     <dt>Conception et réalisation</dt><dd><a href="https://dop-s-seven.vercel.app" target="_blank" rel="noopener">Dop's Com</a></dd>
+    </dl>
+    <h3>Hébergement</h3>
+    <p>Le site est hébergé par GitHub Pages, service de la société GitHub, Inc.</p>
+    <dl style="margin-top:12px"><dt>Adresse</dt><dd>88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</dd><dt>Téléphone</dt><dd>+1 877 448 4820</dd><dt>Site</dt><dd><a href="https://pages.github.com" target="_blank" rel="noopener">pages.github.com</a></dd></dl>
+    <h3>Propriété intellectuelle</h3>
+    <p>Les textes, la mise en page et le monogramme AMT sont la propriété d'André Mariano Tohio. Toute reproduction, représentation ou adaptation, totale ou partielle, sans autorisation écrite préalable est interdite.</p>
+    <p>Les logos des institutions, établissements et partenaires cités appartiennent à leurs titulaires respectifs. Ils sont reproduits à seule fin d'illustrer les formations suivies, les expériences professionnelles et les collaborations mentionnées.</p>
+    <p>Crédits photographiques : CNOS BEN ; Trésor Degbeko (Trechart). Tous droits réservés à leurs auteurs.</p>
+    <h3>Responsabilité</h3>
+    <p>Les informations publiées sur ce site sont fournies à titre général et de présentation. Elles ne constituent pas une consultation juridique et ne sauraient remplacer un avis adapté à une situation particulière.</p>
+    <p>Le site contient des liens vers des services tiers (outil de prise de rendez-vous Google Agenda, LinkedIn, messagerie électronique). Leur contenu et leur fonctionnement relèvent de la seule responsabilité de leurs éditeurs.</p>
+   </article>
+   <article data-t="confidentialite">
+    <h2>Politique de <b>confidentialité</b></h2>
+    <p class="upd">Dernière mise à jour : 13 décembre 2026</p>
+    <p class="lgi">En bref : le code de ce site ne dépose aucun cookie, n'utilise aucun outil de mesure d'audience ou de publicité et ne contient aucun formulaire. Les polices de caractères sont hébergées sur le site lui-même. Vos données ne sont traitées que si vous choisissez de prendre contact.</p>
+    <h3>Responsable du traitement</h3>
+    <p>André Mariano Tohio, joignable à l'adresse tandremariano@gmail.com.</p>
+    <p>Les traitements décrits ici sont mis en œuvre dans le respect du Règlement (UE) 2016/679 (RGPD) et du Livre V de la loi n° 2017-20 du 20 avril 2018 portant code du numérique en République du Bénin, modifiée par la loi n° 2020-35.</p>
+    <h3>Lors de la consultation du site</h3>
+    <p>La simple consultation du site n'entraîne aucune collecte de données par son éditeur. La plateforme qui héberge le site (GitHub Pages) peut traiter des données techniques de connexion (adresse IP, type de navigateur, date et heure de la visite) nécessaires à l'affichage et à la sécurité des pages, selon sa propre politique de confidentialité : <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">déclaration de confidentialité de GitHub</a>.</p>
+    <h3>Lorsque vous prenez contact</h3>
+    <p>Si vous réservez un rendez-vous via l'outil de prise de rendez-vous en ligne (Google Agenda), écrivez par email ou sur LinkedIn, les données suivantes sont traitées :</p>
+    <ul><li>votre nom et vos coordonnées (adresse email, profil) ;</li><li>le créneau choisi, le contenu de vos messages et l'objet de votre demande.</li></ul>
+    <dl style="margin-top:16px">
+     <dt>Finalité</dt><dd>Répondre à votre demande et, le cas échéant, préparer une collaboration.</dd>
+     <dt>Base légale</dt><dd>Mesures précontractuelles prises à votre demande et intérêt légitime à répondre aux sollicitations reçues.</dd>
+     <dt>Durée de conservation</dt><dd>3 ans à compter du dernier contact émanant de vous. En cas de mission, pendant la durée de la relation puis selon les durées légales applicables.</dd>
+     <dt>Destinataire</dt><dd>André Mariano Tohio uniquement. Vos données ne sont ni vendues ni cédées.</dd>
+    </dl>
+    <p style="margin-top:14px">Les services que vous choisissez d'utiliser (Google Agenda, LinkedIn, messagerie électronique) traitent également ces données selon leurs propres politiques, ce qui peut impliquer des transferts de données hors du Bénin et de l'Union européenne.</p>
+    <h3>Vos droits</h3>
+    <p>Vous disposez d'un droit d'accès, de rectification, d'effacement, d'opposition et de limitation du traitement, ainsi que d'un droit à la portabilité de vos données. Pour les exercer, écrivez à tandremariano@gmail.com. Une réponse vous sera apportée dans un délai d'un mois.</p>
+    <p>Vous pouvez également introduire une réclamation auprès de l'Autorité de Protection des Données Personnelles (APDP) au Bénin, ou de la Commission nationale de l'informatique et des libertés (CNIL) en France : <a href="https://www.cnil.fr" target="_blank" rel="noopener">cnil.fr</a>.</p>
+    <h3>Sécurité et évolution</h3>
+    <p>Les échanges sont conservés sur des outils protégés par authentification. Cette politique peut être mise à jour pour tenir compte de l'évolution du site ou de la réglementation ; la date de dernière mise à jour figure en haut de page.</p>
+   </article>
+  </div>
+ </div>
+</div>
+<footer><span>© 2026 André Mariano Tohio · Juriste du numérique &amp; du sport · <a href="https://www.linkedin.com/in/andr%C3%A9-mariano-tohio-140514a8/" target="_blank" rel="noopener">LinkedIn</a></span><nav aria-label="Informations légales"><a href="#mentions-legales">Mentions légales</a><a href="#confidentialite">Politique de confidentialité</a><span>Photos : CNOS BEN · Trésor Degbeko (Trechart)</span><span>Conception et réalisation : <a href="https://dop-s-seven.vercel.app" target="_blank" rel="noopener" style="color:#fff;font-weight:600">Dop's Com</a></span></nav></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const ck='<svg viewBox="0 0 24 24" fill="none" stroke-width="2.4"><path d="M5 12l4 4 10-10"/></svg>';
+$('mq').innerHTML=Array(2).fill(['Protection des données','Intelligence artificielle','Conformité','Éthique numérique','Droit du sport','Gouvernance'].map(t=>`<span>${t}</span>`).join('')).join('');
+
+const ic={
+ shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><rect x="9" y="11" width="6" height="5" rx="1"/><path d="M10 11V9.5a2 2 0 014 0V11"/>',
+ chip:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2.5v3.5M15 2.5v3.5M9 18v3.5M15 18v3.5M2.5 9h3.5M2.5 15h3.5M18 9h3.5M18 15h3.5"/><rect x="10" y="10" width="4" height="4" rx=".5"/>',
+ check:'<circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.5 9"/>',
+ trophy:'<path d="M8 4h8v5a4 4 0 01-8 0z"/><path d="M8 6H5a3 3 0 003 4M16 6h3a3 3 0 01-3 4M12 13v4M9 21h6M10 17h4v4h-4z"/>',
+ grad:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/>',
+ globe:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13l2 2 4-4"/>'
+};
+const svg=(k)=>`<svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ic[k]}</svg>`;
+
+const ex=[
+ ['shield','Protection des données personnelles','Collecte, traitement et sécurisation des données au sein des organisations.',['Mise en conformité de sites web','Information des personnes concernées','Sécurisation des informations']],
+ ['chip','Intelligence artificielle','Cadre juridique, gouvernance et maîtrise des risques liés aux usages de l’IA.',['Enjeux réglementaires et éthiques','Responsabilité et gouvernance','Risques et opportunités sectoriels']],
+ ['check','Conformité et gouvernance','Des règles claires et applicables pour les entreprises et les institutions.',['Gouvernance numérique','Maîtrise des risques','Sensibilisation des dirigeants']],
+ ['trophy','Droit du sport','Accompagnement des fédérations, des clubs et des acteurs du mouvement sportif.',['Administration sportive','Formation des dirigeants','Médias et contenus sportifs']]
+];
+$('xg').innerHTML=ex.map((e,i)=>`<article class="xc rv" style="--d:${i*.08}s"><div class="ic">${svg(e[0])}</div><h3>${e[1]}</h3><p>${e[2]}</p><ul>${e[3].map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+const CAL='https://calendar.app.google/SjCxGNrbbnTkbydL6';
+const cal='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3v3H8z"/></svg>';
+const sv=[
+ ['shield','Conseil et accompagnement juridique','Analyse, orientation, recommandations et sécurisation de vos projets.'],
+ ['check','Mise en conformité et structuration','Audits, diagnostics, rédaction documentaire, procédures et accompagnement opérationnel.'],
+ ['grad','Formation et sensibilisation','Sessions destinées aux dirigeants, collaborateurs, associations, fédérations et professionnels.']
+];
+$('sg').innerHTML=sv.map((v,i)=>`<article class="sv rv" style="--d:${i*.08}s"><div class="ic">${svg(v[0])}</div><h3>${v[1]}</h3><p style="flex:1;margin-bottom:26px">${v[2]}</p><a href="${CAL}" target="_blank" rel="noopener">Prendre rendez-vous ${cal}</a></article>`).join('');
+const dom=[
+ ['trophy','Droit du sport','Sportifs, clubs, fédérations et organisateurs',[
+  'Rédaction, analyse et sécurisation des contrats sportifs et des conventions de partenariat',
+  'Accompagnement juridique des sportifs, entraîneurs, agents et autres acteurs du mouvement sportif',
+  'Droit à l’image des sportifs et encadrement de son exploitation commerciale',
+  'Sponsoring, mécénat et partenariats commerciaux dans le sport',
+  'Accompagnement juridique dans l’organisation des compétitions, événements et manifestations sportives',
+  'Analyse des règlements sportifs et accompagnement dans leur application',
+  'Prévention et gestion des différends dans le milieu sportif',
+  'Responsabilité juridique des acteurs et des organisations sportives',
+  'Protection des mineurs et prévention des violences dans le sport',
+  'Politiques d’intégrité, d’éthique et de bonne gouvernance sportive',
+  'Sensibilisation et formation des dirigeants, responsables administratifs et acteurs du sport']],
+ ['shield','Protection des données personnelles','RGPD et Code du numérique béninois',[
+  'Mise en conformité au RGPD et aux législations nationales applicables, notamment le Code du numérique béninois',
+  'Cartographie des traitements et élaboration du registre des activités de traitement',
+  'Réalisation et accompagnement des analyses d’impact relatives à la protection des données (AIPD)',
+  'Élaboration des politiques de confidentialité et des mentions d’information',
+  'Gestion des droits des personnes concernées : accès, rectification, effacement, opposition et autres droits applicables',
+  'Accompagnement dans la gestion des violations de données personnelles',
+  'Encadrement juridique des relations avec les sous-traitants et partenaires',
+  'Analyse des transferts de données et des traitements impliquant des acteurs tiers',
+  'Définition des procédures internes et des mesures organisationnelles de protection des données',
+  'Accompagnement dans les démarches auprès des autorités de protection des données',
+  'Sensibilisation et formation des collaborateurs, dirigeants et responsables de traitement',
+  'Structuration de la gouvernance de la protection des données et accompagnement aux missions du DPO']]
+];
+$('dp').innerHTML=dom.map((d,i)=>`<article class="pn rv" style="--d:${i*.1}s"><div class="hd"><span class="ic">${svg(d[0])}</span><div><h4>${d[1]}</h4><p>${d[2]}</p></div></div><ul>${d[3].map(x=>`<li>${x}</li>`).join('')}</ul><div class="ft"><a class="go" href="${CAL}" target="_blank" rel="noopener">${cal} Prendre rendez-vous</a></div></article>`).join('');
+$('how').innerHTML=[['Étape 1','Rendez-vous','Un premier échange pour comprendre votre contexte et vos besoins.'],['Étape 2','Diagnostic','Une analyse de vos pratiques et des risques juridiques.'],['Étape 3','Plan d\u2019action','Des recommandations claires, priorisées et applicables.'],['Étape 4','Accompagnement','Une mise en œuvre suivie et des équipes formées.']].map(h=>`<div><small>${h[0]}</small><b>${h[1]}</b><span>${h[2]}</span></div>`).join('');
+$('tp').innerHTML=['La protection des données personnelles dans les organisations sportives','Les obligations liées à la collecte et au traitement des données','La sécurisation des informations','Les enjeux de conformité et de gouvernance','Les opportunités et les risques de l’intelligence artificielle dans le sport'].map((t,i)=>`<li class="rv" style="--d:${.1+i*.06}s">${ck}<span>${t}</span></li>`).join('');
+
+$('rg').innerHTML=[['TA by Tosin','logo-ta.png'],['ASBD Bénin','logo-asbd.png'],['Le Onze du Bénin','onze-jaune.png']].map((r,i)=>`<article class="br rv" style="--d:${i*.08}s"><div class="top"><i></i><i></i><i></i><span>Site web · ${r[0]}</span></div><div class="bd"><span class="cl-l"><img src="${r[1]}" alt="Logo ${r[0]}"></span><div><h3>${r[0]}</h3><p>Mise en conformité du site web : protection des données et obligations d’information.</p></div></div></article>`).join('');
+$('fl').innerHTML=[['CNOS-BEN · 2026','Présidents et secrétaires généraux','Formation des dirigeants des fédérations sportives du Bénin à la protection des données et à la gouvernance.'],['Mouvement sportif','Acteurs du sport béninois','Formation des acteurs du mouvement sportif béninois aux enjeux juridiques du numérique.']].map((f,i)=>`<article class="fi rv" style="--d:${i*.08}s"><small>${f[0]}</small><h3>${f[1]}</h3><p>${f[2]}</p></article>`).join('');
+
+$('dg').innerHTML=[['Diplôme Data Protection Management','Institut Mines-Télécom Business School','Protection des données','logo-imt.png'],['Maîtrise en droit du numérique','Faculté de droit et science politique, Aix-Marseille Université','Numérique','logo-amu.png'],['Master droit des affaires','Option droit du numérique et de la propriété intellectuelle, Hautes Études Appliquées du Droit (HEAD)','Affaires et PI','logo-head.png'],['Diplôme d’université en droit du sport','Faculté de droit, Université Paris-Est Créteil','Sport','logo-upec.png']].map((d,i)=>`<article class="dc rv" style="--d:${i*.08}s">${d[3]?`<div class="sl"><img src="${d[3]}" alt="Logo ${d[1]}"></div>`:`<div class="sl">${svg('grad')}</div>`}<h3>${d[0]}</h3><p>${d[1]}</p><span>${d[2]}</span></article>`).join('');
+
+const award='<svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M9 14.5L7.5 22l4.5-2.5 4.5 2.5-1.5-7.5"/><path d="M9.5 9l1.8 1.8L14.8 7.3"/></svg>';
+$('cl2').innerHTML=[['Guide de la continuité d’activité','Secrétariat général de la défense et de la sécurité nationale (SGDSN)','Mai 2026'],['Lutte contre le blanchiment et le trafic d’influence (LCB)','Bpifrance','Janv. 2025'],['Certification MOOC RGPD','CNIL','Avr. 2023'],['Les fondements du RGPD','LinkedIn Learning','Avr. 2023'],['L’intelligence artificielle et le RGPD','LinkedIn Learning','Avr. 2023']].map((c,i)=>`<div class="ce rv" style="--d:${i*.06}s"><span class="bd">${award}</span><div><b>${c[0]}</b><small>${c[1]}</small></div><time>${c[2]}</time></div>`).join('');
+$('tl').insertAdjacentHTML('beforeend',[['<img class="full" src="logo-otl-box.png" alt="Logo OTL Conseils">','Bénin','OTL Conseils','Collaborateur au sein de l’un des plus anciens cabinets d’avocats du Bénin : recherches juridiques et veille législative, rédaction d’actes (conclusions, assignations, contrats) et suivi des audiences aux côtés des avocats.'],['MTP','Bordeaux, France','MTP Conseil','Missions de conseil et d’accompagnement stratégique : numérique, organisation des entreprises, gouvernance et conformité.'],['<img src="logo-caf.png" alt="Logo Caf du Val d’Oise">','Val-d’Oise, France','CAF du Val-d’Oise','Digital lawyer en protection des données : analyse de la conformité RGPD des traitements, tenue du registre, réponses aux demandes d’exercice de droits, gestion des violations de données et pilotage d’un contrôle blanc de la CNIL.']].map(s=>`<div class="ts"><span class="dot">${s[0]}</span><div class="pl">${s[1]}</div><h3>${s[2]}</h3><p>${s[3]}</p></div>`).join(''));
+
+$('lgs').innerHTML=[['logo-ministere.png','Ministère des Sports et de l\u2019Engagement civique du Bénin'],['logo-cnos.png','Comité national olympique et sportif béninois'],['logo-os.png','Solidarité Olympique'],['logo-bouygues.png','Bouygues Travaux Publics'],['onze-jaune.png','Le Onze du Bénin','https://leonzedubenin.com/'],['logo-asbd.png','Association des supporters béninois de la diaspora'],['logo-ta.png','TA by Tosin']].map((l,i)=>l[2]?`<a class="lgo rv" style="--d:${i*.05}s" href="${l[2]}" target="_blank" rel="noopener"><img src="${l[0]}" alt="${l[1]}" title="${l[1]} : site officiel"></a>`:`<div class="rv" style="--d:${i*.05}s"><img src="${l[0]}" alt="${l[1]}" title="${l[1]}"></div>`).join('');
+$('tk').innerHTML=[['awards1.jpg','Panel','Intervention publique','1080/720'],['podium.jpg','Au pupitre','Cérémonie officielle · © Trésor Degbeko','1280/853'],['cnos2.jpg','Formation CNOS-BEN','Personne concernée et responsable de traitement','1080/740'],['awards2.jpg','Prise de parole','Intervention publique','863/1080']].map(g=>`<figure style="aspect-ratio:${g[3]}"><img src="${g[0]}" alt="${g[1]} : ${g[2]}"><figcaption><b>${g[1]}</b><span>${g[2]}</span></figcaption></figure>`).join('');
+const tk=$('tk');
+const step=d=>{const f=tk.querySelector('figure');tk.scrollBy({left:d*((f?f.offsetWidth:400)+18),behavior:'smooth'})};
+$('pv').addEventListener('click',()=>step(-1));$('nx').addEventListener('click',()=>step(1));
+tk.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+document.querySelectorAll('.xc').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',(e.clientX-r.left)+'px');c.style.setProperty('--y',(e.clientY-r.top)+'px')}));
+
+$('cp').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('tandremariano@gmail.com');b.textContent='Copié'}catch(_){b.textContent='Sélectionnez l’adresse'}setTimeout(()=>b.textContent='Copier',2200)});
+
+const ov=$('lgov'),docs=['mentions-legales','confidentialite'];let lastY=0;
+const route=()=>{const h=location.hash.slice(1);const on=docs.includes(h);if(on&&!ov.classList.contains('on'))lastY=scrollY;ov.classList.toggle('on',on);document.documentElement.style.overflow=on?'hidden':'';if(on){ov.querySelectorAll('[data-t]').forEach(e=>e.classList.toggle('cur',e.dataset.t===h));ov.scrollTop=0;$('lgx').focus({preventScroll:true})}};
+const close=()=>{history.replaceState(null,'',location.pathname+location.search);route();scrollTo(0,lastY)};
+$('lgx').addEventListener('click',close);ov.addEventListener('click',e=>{if(e.target===ov)close()});addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('on'))close()});
+addEventListener('hashchange',route);route();
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const count=el=>{const n=+el.dataset.n,from=n>1000?n-30:0,t0=performance.now(),dur=1600;const f=t=>{const p=Math.min(1,(t-t0)/dur),e=1-(1-p)**3;el.textContent=Math.round(from+(n-from)*e);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window&&!reduce){
+ const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');en.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(en.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.08});
+ els.forEach(el=>io.observe(el));
+}else els.forEach(el=>el.classList.add('in'));
+
+const nav=$('nav'),prog=$('prog'),hi=$('arch');
+const onScroll=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;nav.classList.toggle('s',y>40);prog.style.transform=`scaleX(${h>0?y/h:0})`;if(!reduce&&y<innerHeight)hi.style.transform=`translateY(${y*.08}px)`};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+}
+</script>
+</body>
+</html>
